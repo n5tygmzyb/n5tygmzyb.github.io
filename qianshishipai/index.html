@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>奷尸实拍_影视特效幕后解析_视觉创作纪实</title>
+<meta name="description" content="奷尸实拍专题页，记录影视特效化妆与实拍摄影的幕后创作，解析道具制作、光影布景与团队协作，呈现视觉作品的纪实过程。">
+<meta name="keywords" content="奷尸实拍,影视特效,实拍摄影,特效化妆,幕后制作">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="奷尸实拍_影视特效幕后解析_视觉创作纪实">
+<meta property="og:description" content="记录奷尸实拍题材的视觉创作过程，从特效化妆到实拍摄影，呈现幕后团队的完整协作纪实。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#2b4a6f;
+  --main-dark:#1c3350;
+  --accent:#c96a3b;
+  --accent-soft:#f2d9cb;
+  --bg:#f4f6f9;
+  --card:#ffffff;
+  --ink:#22303f;
+  --ink-soft:#5b6b7c;
+  --line:#dde4ec;
+  --shadow:0 6px 22px rgba(34,48,63,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;color:var(--main-dark)}
+h2{font-size:1.6rem;margin-bottom:.6rem}
+h3{font-size:1.15rem;margin-bottom:.4rem}
+p{color:var(--ink-soft)}
+.wrap{width:92%;max-width:1140px;margin:0 auto}
+.section{padding:3rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.4rem}
+.btn{
+  display:inline-block;background:var(--main);color:#fff;padding:.68rem 1.4rem;
+  border-radius:999px;font-size:.92rem;font-weight:600;border:2px solid var(--main);
+  transition:background .25s,color .25s,transform .2s;cursor:pointer;
+}
+.btn:hover{background:var(--main-dark);border-color:var(--main-dark);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--main)}
+.btn.ghost:hover{background:var(--main);color:#fff}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(244,246,249,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;flex-wrap:wrap}
+.logo{font-size:1.32rem;font-weight:800;color:var(--main-dark);letter-spacing:.04em}
+.logo span{color:var(--accent)}
+nav.main-nav ul{display:flex;gap:1.4rem;list-style:none;flex-wrap:wrap}
+nav.main-nav a{font-size:.94rem;font-weight:600;color:var(--ink);padding:.25rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav.main-nav a:hover,nav.main-nav a:focus{color:var(--accent);border-color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--main);color:#fff;border:0;border-radius:8px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+@media(max-width:820px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{display:none;width:100%}
+  nav.main-nav.open{display:block;animation:fade .25s ease}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;padding:.6rem 0;border-top:1px solid var(--line)}
+  nav.main-nav a{display:block;padding:.6rem 0}
+}
+@keyframes fade{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1c3350 0%,#2b4a6f 55%,#3d6484 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(201,106,59,.32),transparent 55%);
+}
+.hero .wrap{position:relative;z-index:2;padding:4.4rem 0 3.6rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{color:#fff;font-size:2.5rem;margin-bottom:.9rem;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:#f2b48f}
+.hero p{color:#d6e1ec;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.7)}
+.hero .btn.ghost:hover{background:#fff;color:var(--main-dark)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18)}
+.hero-meta{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;font-size:.86rem;color:#c3d2e0}
+.hero-meta b{display:block;color:#fff;font-size:1.25rem}
+@media(max-width:820px){
+  .hero .wrap{grid-template-columns:1fr;padding:3rem 0 2.6rem}
+  .hero h1{font-size:1.95rem}
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:-1.8rem;position:relative;z-index:5}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.5rem;color:var(--main)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* cards / grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+@media(max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(34,48,63,.14)}
+.card figure{aspect-ratio:16/10;overflow:hidden;background:#e8edf3}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);padding:.15rem .6rem;border-radius:999px;width:fit-content}
+.card-body p{font-size:.9rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.8rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.38rem 1rem;font-size:.86rem;cursor:pointer;
+  transition:all .2s;font-weight:600;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);color:#fff;border-color:var(--main)}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-row input{
+  flex:1;min-width:200px;padding:.68rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--main);outline:none;box-shadow:0 0 0 3px rgba(43,74,111,.15)}
+.empty-tip{text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem;display:none}
+
+/* article list */
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;box-shadow:var(--shadow);display:grid;grid-template-columns:120px 1fr;gap:1.3rem;
+  transition:transform .25s,border-color .25s;
+}
+.article:hover{transform:translateX(4px);border-color:#c3d2e0}
+.article .date-box{background:var(--main);color:#fff;border-radius:10px;text-align:center;padding:.7rem .4rem;height:fit-content}
+.article .date-box b{display:block;font-size:1.3rem}
+.article .date-box span{font-size:.74rem;opacity:.85}
+.article p{font-size:.92rem;margin-top:.4rem}
+.article-meta{display:flex;gap:1rem;font-size:.78rem;color:var(--ink-soft);margin-top:.6rem;flex-wrap:wrap}
+@media(max-width:560px){.article{grid-template-columns:1fr}.article .date-box{width:90px}}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);margin-top:1rem}
+.timeline-item{position:relative;padding-bottom:1.8rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.05rem;top:.4rem;width:12px;height:12px;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+.timeline-item h3{font-size:1.05rem}
+.timeline-item p{font-size:.92rem}
+
+/* interaction bar */
+.interact{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);padding:.5rem 1rem;border-radius:999px;
+  font-size:.86rem;cursor:pointer;transition:all .2s;font-weight:600;
+}
+.act-btn:hover{border-color:var(--main);color:var(--main)}
+.act-btn.liked{background:#fdece3;border-color:var(--accent);color:var(--accent)}
+.act-btn.saved{background:#e8f0f8;border-color:var(--main);color:var(--main)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--main-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q .ico{color:var(--accent);transition:transform .25s;font-weight:800}
+.faq-q.open .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.92rem;padding-bottom:1rem}
+
+/* modal + toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,32,46,.55);display:none;align-items:center;justify-content:center;
+  z-index:100;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:480px;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:fade .25s ease;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.92rem;margin-bottom:1rem}
+.modal .close{margin-top:.4rem}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--main-dark);
+  color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;
+  transition:all .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer.site{background:var(--main-dark);color:#c3d2e0;margin-top:2rem;padding:3rem 0 1.6rem}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site ul{list-style:none;font-size:.88rem;display:flex;flex-direction:column;gap:.45rem}
+footer.site a:hover{color:#f2b48f}
+footer .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;text-align:center}
+@media(max-width:820px){footer.site .cols{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){footer.site .cols{grid-template-columns:1fr}}
+
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;background:var(--main);color:#fff;border:0;
+  width:44px;height:44px;border-radius:50%;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:all .3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top">奷尸<span>实拍</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#works">实拍档案</a></li>
+        <li><a href="#craft">制作解析</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#team">团队风采</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Visual Production Journal</span>
+        <h1>奷尸实拍：把想象<b>落到镜头里</b>的视觉纪实</h1>
+        <p>从特效化妆的细节打磨，到实拍摄影的光影调度，奷尸实拍记录每一个把构思变成画面的现场瞬间。这里呈现的是团队、工序与审美的完整协作过程。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#works">浏览实拍档案</a>
+          <a class="btn ghost" href="#craft">了解制作流程</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>48</b>已归档实拍项目</div>
+          <div><b>12</b>合作特效团队</div>
+          <div><b>2026</b>年度专题更新</div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="奷尸实拍片场灯光与摄影设备布置现场" loading="eager" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>9.4万</b><span>帧素材归档</span></div>
+      <div class="stat"><b>26</b><span>特效化妆方案</span></div>
+      <div class="stat"><b>1500+</b><span>现场工作小时</span></div>
+      <div class="stat"><b>98%</b><span>镜头一次通过率</span></div>
+    </div>
+  </div>
+
+  <!-- Works -->
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Archive</span>
+        <h2>奷尸实拍档案：近期完成的视觉项目</h2>
+        <p>每一个项目都从一个模糊的视觉概念开始，经过分镜、化妆、布景与实拍四个阶段，最终沉淀为可复用的影像素材。以下为近三个月内完成并归档的代表案例。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索项目名称或关键词，例如：夜景、特效化妆、实拍" aria-label="搜索实拍项目">
+        <button class="btn" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="项目分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="makeup">特效化妆</button>
+        <button class="chip" data-filter="light">光影布景</button>
+        <button class="chip" data-filter="motion">动态实拍</button>
+        <button class="chip" data-filter="prop">道具制作</button>
+      </div>
+
+      <div class="grid-3" id="workGrid">
+        <article class="card" data-cat="makeup">
+          <figure><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=700&q=70" alt="奷尸实拍特效化妆阶段的面部细节塑造" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">特效化妆</span>
+            <h3>《夜行档案》面部塑形实录</h3>
+            <p>以硅胶与仿生材质完成的面部细节，在四小时的分层上色中逐步接近预设质感。</p>
+            <div class="card-foot">
+              <button class="act-btn like-btn" data-count="126">♥ 点赞 <span class="num">126</span></button>
+              <button class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="light">
+          <figure><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="奷尸实拍夜景光影布景中的摄影机位" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">光影布景</span>
+            <h3>低照度环境下的实拍打光</h3>
+            <p>用三组侧逆光与雾机营造纵深，让画面在极低照度下仍有清晰的层次过渡。</p>
+            <div class="card-foot">
+              <button class="act-btn like-btn" data-count="98">♥ 点赞 <span class="num">98</span></button>
+              <button class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="motion">
+          <figure><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" alt="奷尸实拍动态镜头中的轨道摄影机" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">动态实拍</span>
+            <h3>轨道镜头与稳定器的配合</h3>
+            <p>在狭窄空间内完成长距离跟拍，路线预演与节奏控制是成功的关键。</p>
+            <div class="card-foot">
+              <button class="act-btn like-btn" data-count="143">♥ 点赞 <span class="num">143</span></button>
+              <button class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="prop">
+          <figure><img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=70" alt="奷尸实拍道具制作中的手工雕刻工作台" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">道具制作</span>
+            <h3>仿旧质感道具的制作工艺</h3>
+            <p>从翻模到做旧，每一件道具都经过至少六道工序，才具备镜头前的真实感。</p>
+            <div class="card-foot">
+              <button class="act-btn like-btn" data-count="87">♥ 点赞 <span class="num">87</span></button>
+              <button class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="makeup">
+          <figure><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=70" alt="奷尸实拍化妆间的特效材料与工具" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">特效化妆</span>
+            <h3>皮肤质感的分层上色法</h3>
+            <p>利用油彩与喷绘的叠加，让静态材质在镜头中呈现出接近真实的个体差异。</p>
+            <div class="card-foot">
+              <button class="act-btn like-btn" data-count="112">♥ 点赞 <span class="num">112</span></button>
+              <button class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="light">
+          <figure><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="奷尸实拍外景环境中的自然光取景" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">光影布景</span>
+            <h3>外景自然光与人工光的平衡</h3>
+            <p>在傍晚窗口期完成补光，让主体与环境的色温自然衔接，不留明显过渡痕迹。</p>
+            <div class="card-foot">
+              <button class="act-btn like-btn" data-count="76">♥ 点赞 <span class="num">76</span></button>
+              <button class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的项目，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section class="section" id="craft" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Process</span>
+        <h2>奷尸实拍的四个制作阶段</h2>
+        <p>实拍不是一次快门的结果，而是由前期策划、现场执行与后期整理共同完成的系统工程。以下阶段划分适用于多数视觉类实拍项目。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <h3>一、概念与分镜</h3>
+              <p>先确定画面情绪与叙事目标，再把镜头拆解为可执行的清单。分镜稿不需要精细，但必须明确机位、景别与动作节奏，避免现场反复调整。</p>
+            </div>
+            <div class="timeline-item">
+              <h3>二、特效化妆与道具</h3>
+              <p>根据分镜确定需要呈现的细节层级。特效化妆通常安排在开拍前两到三天完成小样测试，确认材质在灯光下的反光表现是否符合预期。</p>
+            </div>
+            <div class="timeline-item">
+              <h3>三、布景与灯光</h3>
+              <p>布景重点在于控制画面的信息密度。灯光需要服务情绪，而不是照亮整个空间。多用局部光与轮廓光，让画面保留呼吸感。</p>
+            </div>
+            <div class="timeline-item">
+              <h3>四、实拍与素材整理</h3>
+              <p>每完成一个镜头立即回看并标记，避免后期返工。素材按场景、机位与条数三重命名，保证多人协作时仍能快速定位。</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="overflow:hidden">
+          <figure style="aspect-ratio:4/3">
+            <img src="https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=800&q=70" alt="奷尸实拍制作团队在监视器前回看镜头" loading="lazy" width="800" height="600">
+          </figure>
+          <div class="card-body">
+            <span class="tag">现场纪实</span>
+            <h3>监视器前的每一次确认</h3>
+            <p>实拍现场最耗时的并非拍摄本身，而是确认。灯光、妆面、道具位置与演员走位需要在同一条画面里达成一致，任何一项偏移都会让镜头重来。</p>
+            <p>团队通常会安排一名现场记录员，负责在每次开拍前核对清单，并在结束后标注可用条数。这套流程看似繁琐，却显著降低了后期筛选成本。</p>
+            <div class="interact">
+              <button class="act-btn like-btn" data-count="204">♥ 点赞 <span class="num">204</span></button>
+              <button class="act-btn copy-btn" data-link="https://example.com/archive/craft">🔗 复制链接</button>
+              <button class="act-btn share-btn">↗ 分享提示</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insight</span>
+        <h2>行业观察：实拍视觉的当下与下一步</h2>
+        <p>当数字技术愈发成熟，实拍反而成为区分作品质感的重要环节。以下是近期行业内值得留意的几个方向。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card-body">
+          <span class="tag">趋势</span>
+          <h3>实拍与数字绘景的结合</h3>
+          <p>越来越多团队选择实拍主体、数字延展背景的方式。这样既能保留材质的真实感，又能控制外景成本与拍摄周期。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="tag">材料</span>
+          <h3>环保特效材料受关注</h3>
+          <p>可降解硅胶与水性油彩在近两年被更多团队采用。虽然成本略高，但现场气味与皮肤负担明显降低，长期来看更可持续。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="tag">流程</span>
+          <h3>小团队的高效协作模式</h3>
+          <p>五人左右的精简团队正在成为主流配置。通过明确分工与清单化管理，小团队同样可以完成复杂度不低的实拍项目。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="tag">设备</span>
+          <h3>轻量化摄影机位方案</h3>
+          <p>稳定器与小型化机身的普及，让狭窄空间的运镜难度大幅下降。手持与机械臂的边界正在变得模糊。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="tag">审美</span>
+          <h3>克制成为新的视觉语言</h3>
+          <p>过度堆砌细节的画面正在减少，观众更愿意为留白与节奏买单。实拍的价值，正在于不可复制的现场真实感。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="tag">人才</span>
+          <h3>复合型岗位需求上升</h3>
+          <p>既懂化妆材料又理解镜头语言的从业者愈发稀缺。跨领域学习，正成为实拍行业从业者的必修课。</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Articles -->
+  <section class="section" id="articles" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Notes</span>
+        <h2>手记：奷尸实拍中的经验与反思</h2>
+        <p>这些手记来自不同项目的现场记录，内容多为具体问题的解决过程，希望对同样在做视觉实拍的人有所参考。</p>
+      </div>
+
+      <article class="article" style="margin-bottom:1.1rem">
+        <div class="date-box"><b>12</b><span>2026.03</span></div>
+        <div>
+          <h3>如何在有限预算下保证画面质感</h3>
+          <p>预算有限时，优先把资源投入到最靠近镜头的部分：妆面、道具质感与主光。背景可以通过暗化与虚化来降低信息量，从而把注意力集中到主体上。很多项目的问题并不在于设备不够好，而在于资源分配失衡。</p>
+          <div class="article-meta"><span>阅读 2.4k</span><span>作者：制作组</span><span>标签：预算 · 质感</span></div>
+        </div>
+      </article>
+
+      <article class="article" style="margin-bottom:1.1rem">
+        <div class="date-box"><b>28</b><span>2026.02</span></div>
+        <div>
+          <h3>特效化妆的现场补妆节奏</h3>
+          <p>连续拍摄超过六小时后，妆面会出现细微位移与油光。建议每完成一组镜头安排一次快速补妆，同时检查边缘的过渡区域。补妆工具应放在随手可取的位置，避免长时间中断拍摄节奏。</p>
+          <div class="article-meta"><span>阅读 1.8k</span><span>作者：化妆组</span><span>标签：补妆 · 节奏</span></div>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="date-box"><b>09</b><span>2026.01</span></div>
+        <div>
+          <h3>窄空间里的机位选择</h3>
+          <p>狭窄环境拍摄时，优先考虑广角贴近与局部特写的组合，避免频繁更换镜头。轨道可以用短距滑轨替代，配合手持完成衔接。关键是提前走位，把每一个可能的位置都试一遍，再决定最终方案。</p>
+          <div class="article-meta"><span>阅读 3.1k</span><span>作者：摄影组</span><span>标签：机位 · 空间</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="section" id="team">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Team</span>
+        <h2>团队风采：让奷尸实拍落地的协作者</h2>
+        <p>一个实拍项目背后，是若干分工明确又彼此依赖的角色。他们共同决定了画面最终呈现的样子。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card-body">
+          <span class="tag">统筹</span>
+          <h3>项目统筹</h3>
+          <p>负责排期、预算与跨组沟通。统筹的价值在于让创意在可执行范围内落地，而不是一味压缩成本。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="tag">造型</span>
+          <h3>特效化妆师</h3>
+          <p>从材料测试到现场上妆，掌握细节的层次与变化。好的化妆师懂得镜头需要什么，而不是追求复杂。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="tag">影像</span>
+          <h3>摄影与灯光</h3>
+          <p>用光塑造情绪，用机位决定节奏。摄影组的判断往往决定了现场拍摄效率的上限。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="tag">道具</span>
+          <h3>道具制作</h3>
+          <p>负责把平面图纸变成可触摸的实物。做旧的尺度尤其考验经验，过与不及都会失真。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="tag">后期</span>
+          <h3>素材整理与调色</h3>
+          <p>负责素材归档与色彩统一。规范的命名与标记，是后期效率的基础。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="tag">记录</span>
+          <h3>现场记录员</h3>
+          <p>核对清单、标注条数、记录问题。看似边缘的位置，却直接影响项目复盘的质量。</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于奷尸实拍的常见问题</h2>
+        <p>以下问题来自合作方与读者的提问，涉及流程、周期与协作方式。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">实拍项目通常需要多长周期？<span class="ico">+</span></button>
+        <div class="faq-a"><p>中等复杂度的项目从概念确认到素材交付，一般需要两到三周。其中前期策划与材料测试约占一周，正式实拍两到三天，其余时间为后期整理与调色。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">特效化妆会不会影响拍摄进度？<span class="ico">+</span></button>
+        <div class="faq-a"><p>合理安排则不会。通常妆面在开拍前完成，现场只做局部补妆。建议提前与化妆组确认妆面维持时长，并在排期时预留补妆窗口。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">如何保证画面质感与预期一致？<span class="ico">+</span></button>
+        <div class="faq-a"><p>关键在于前期测试。正式实拍前应完成至少一次灯光与妆面的联合测试，用实际机位拍摄样片，确认色彩、反光与细节表现后再进入正式拍摄。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">素材交付包含哪些内容？<span class="ico">+</span></button>
+        <div class="faq-a"><p>通常包含按场景分类的原始素材、标记好的可用条数清单，以及一份调色参考。如需要，也可提供精简版成片作为内部审阅使用。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="wrap" style="text-align:center;background:linear-gradient(120deg,#2b4a6f,#1c3350);color:#fff;border-radius:var(--radius);padding:3rem 1.5rem;">
+      <h2 style="color:#fff">想聊聊你的实拍计划？</h2>
+      <p style="color:#d6e1ec;max-width:620px;margin:.6rem auto 1.6rem">无论是特效化妆、光影布景还是完整实拍流程，欢迎把想法告诉我们，一起把它变成可执行的方案。</p>
+      <button class="btn" id="contactBtn" type="button">打开联系入口</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <a class="logo" href="#top" style="color:#fff">奷尸<span>实拍</span></a>
+      <p style="margin-top:.8rem;font-size:.88rem;color:#a9bccd">记录视觉创作现场的每一个瞬间，整理特效化妆、光影布景与实拍摄影的实践经验。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#works">实拍档案</a></li>
+        <li><a href="#craft">制作解析</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#team">团队风采</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容分类</h4>
+      <ul>
+        <li><a href="#works">特效化妆</a></li>
+        <li><a href="#works">光影布景</a></li>
+        <li><a href="#works">动态实拍</a></li>
+        <li><a href="#works">道具制作</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与反馈</h4>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#articles">现场手记</a></li>
+        <li><button class="act-btn copy-btn" data-link="https://example.com/archive" style="border:0;padding:.2rem 0;background:none;color:#c3d2e0">🔗 复制页面链接</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">
+    <p style="color:#a9bccd">© 2026 奷尸实拍视觉档案 · 内容为创作纪实整理，仅供参考</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">联系与投稿</h3>
+    <p id="modalText">感谢关注奷尸实拍专题。如需沟通合作、提交作品或反馈问题，可通过页面底部的复制链接功能保存本页地址，并在后续联系时附上具体项目说明。</p>
+    <button class="btn close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<div class="toast" id="toast">已复制链接</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:820px)').matches){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('#filters .chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+  var currentSearch = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = card.textContent.toLowerCase();
+      var searchOk = !currentSearch || text.indexOf(currentSearch) > -1;
+      var show = catOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentSearch = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentSearch){
+      showToast('已按「' + searchInput.value.trim() + '」筛选');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keyup', function(e){
+    if(e.key === 'Enter') doSearch();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('请手动复制：' + link);
+        });
+      } else {
+        showToast('链接：' + link);
+      }
+    });
+  });
+
+  /* 分享提示 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('已生成分享提示，可复制链接发送给同事');
+    });
+  });
+
+  /* 联系弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var contactBtn = document.getElementById('contactBtn');
+  contactBtn.addEventListener('click', function(){
+    modalMask.classList.add('show');
+  });
+  modalClose.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('show'); }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var answer = q.nextElementSibling;
+      var open = q.classList.toggle('open');
+      if(open){
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      } else {
+        answer.style.maxHeight = '0px';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2000);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "奷尸实拍",
+  "url": "https://example.com/",
+  "description": "奷尸实拍专题页，记录影视特效化妆与实拍摄影的幕后创作，解析道具制作、光影布景与团队协作。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "奷尸实拍视觉档案"
+  }
+}
+</script>
+</body>
+</html>
